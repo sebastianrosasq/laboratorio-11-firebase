@@ -35,6 +35,8 @@ proguard/
 captures/
 
 # IntelliJ
+/start/.idea/
+.DS_Store
 *.iml
 .idea/workspace.xml
 .idea/tasks.xml
